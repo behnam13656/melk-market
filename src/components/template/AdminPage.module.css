@@ -5,3 +5,40 @@
   padding: 10px 15px;
   border-radius: 10px;
 }
+
+.usersSection {
+  margin-bottom: 40px;
+}
+
+.usersSection h2,
+.profilesSection h2 {
+  color: #304ffe;
+  margin-bottom: 15px;
+}
+
+.tableWrapper {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+}
+
+.table th,
+.table td {
+  border: 1px solid #d9d9d9;
+  padding: 10px;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.table th {
+  background-color: #edf1ff;
+  color: #304ffe;
+}
+
+.table tbody tr:nth-child(even) {
+  background-color: #f7f8ff;
+}

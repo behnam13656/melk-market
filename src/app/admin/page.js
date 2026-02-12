@@ -19,10 +19,11 @@ async function Admin() {
   if (user.role !== "ADMIN") redirect("/dashboard");
 
   const profiles = await Profile.find({ published: false });
+  const users = await User.find({}, { name: 1, lastname: 1, email: 1, role: 1, createdAt: 1 });
 
   return (
     <DashboardSidebar role={user.role} email={user.email}>
-      <AdminPage profiles={profiles} />
+      <AdminPage profiles={profiles} users={users} />
     </DashboardSidebar>
   );
 }
